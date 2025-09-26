@@ -2,7 +2,7 @@ import java.util.*;
 
 public class PokerDeck {
 
-    // Clase interna que representa una carta
+    // Clase que representa una carta
     static class Card {
         private String palo;
         private String color;
@@ -20,7 +20,7 @@ public class PokerDeck {
         }
     }
 
-    // Clase interna que representa el deck
+    // Clase que representa el deck
     static class Deck {
         private List<Card> cartas;
         private Set<Card> descartadas;
@@ -89,4 +89,5 @@ public class PokerDeck {
         deck.pick();
         deck.hand();
     }
+
 }
